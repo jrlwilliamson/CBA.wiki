@@ -1,15 +1,16 @@
-didata.com.au
-emc.com
-microsoft.com
-iomega.com
-rsa.com
-symantec.com
-avanade.com
-accenture.com
-gn.com
-jabra.com
-team.telstra.com
-hp.com
+di* data.com.au
+
+* emc.com
+* microsoft.com
+* iomega.com
+* rsa.com
+* symantec.com
+* avanade.com
+* accenture.com
+* gn.com
+* jabra.com
+* team.telstra.com
+* hp.com
 onmicrosoft.com
 netapp.com
 firststate.co.uk
